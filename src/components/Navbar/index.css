@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    position: relative;
+    background: transparent;
+    border-radius: 0 0 12px 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.navbar h1 {
+    font-size: 28px;
+    margin-left: 80px;
+    margin-top: 20px;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-items {
+    display: flex;
+    gap: 72px;
+    margin-right: 42px;
+}
+
+.nav-items a {
+    color: #fff;
+}
+
+.nav-link {
+    font-size: 16px;
+    color: #1a237e;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: #3949ab;
+}
+
+.menu-icon, .close-icon {
+    height: 32px;
+    width: 32px;
+    margin-right: 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    display: none;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+    .nav-items {
+        display: none;
+    }
+    .menu-icon {
+        display: block;
+    }
+}
+
+.navbar:hover {
+    box-shadow: 0 4px 12px #fff;
+    transition: box-shadow 0.3s;
+}
+
+/* Mobile menu overlay */
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 70vw;
+    max-width: 320px;
+    height: 100vh;
+    background: #fff;
+    box-shadow: -2px 0 12px rgba(0,0,0,0.12);
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    padding: 32px 24px;
+    animation: slideIn 0.2s;
+}
+
+@keyframes slideIn {
+    from { right: -100vw; }
+    to { right: 0; }
+}
+
+.mobile-nav-items {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.mobile-nav-link {
+    font-size: 18px;
+    color: #1a237e;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.close-icon {
+    display: block;
+    position: absolute;
+    top: 24px;
+    right: 24px;
+}
